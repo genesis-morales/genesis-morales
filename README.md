@@ -22,14 +22,16 @@ My interests lie at the intersection of software engineering, applied artificial
 - **Intelligent Automation:** Process optimization and integrations.
 - **Software Quality:** Testing, reliability and maintainability.
 
+
 ## 02 / Selected projects
 
 | Project | Description |
 |---|---|
-| Hotel Reservation System | Full-stack hotel management and reservation system. |
-| DevCoach AI | Collaborative AI agent hackathon project. |
-| Foro Hub API | REST API with authentication and database persistence. |
-| QA Automation | Automated functional testing with Selenium and JUnit. |
+| Hotel Reservation System — [Backend](https://github.com/genesis-morales/hmap-api) · [Frontend](https://github.com/genesis-morales/hmap-front) | Full-stack hotel management and reservation system. |
+| [DevCoach AI](https://github.com/Lunisa202/DevCoach-AI) | Collaborative AI agent hackathon project. |
+| [Foro Hub API](https://github.com/genesis-morales/foro-hub) | REST API with authentication and database persistence. |
+| [QA Automation](https://github.com/genesis-morales/qa-automation-project) | Automated functional testing with Selenium and JUnit. |
+| [Personal Portfolio](https://github.com/genesis-morales/portfolio-genesis) | Personal website showcasing my professional journey and technical projects. |
 
 ## 03 / Technical toolkit
 
